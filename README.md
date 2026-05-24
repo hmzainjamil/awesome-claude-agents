@@ -1,238 +1,272 @@
-# Awesome Claude Agents - AI Development Team 🚀
+# awesome-claude-agents
 
-**Supercharge Claude Code with a team of specialized AI agents** that work together to build complete features, debug complex issues, and handle any technology stack with expert-level knowledge.
-
-## 🎯 The Problem & Solution
-
-While Claude Code is powerful, complex projects need specialized expertise. Generic AI responses often miss best practices, leading to suboptimal code.
-
-**Our solution:** A team of specialized AI agents that work together, each with deep expertise in their domain. Just like a real development team, but available 24/7.
-
-## 💡 See The Difference
-
-```
-You: "Build user management"
-
-Without Agent Team:
-Claude: *Generic authentication implementation*
-
-With Agent Team:
-├── Tech Lead: "I'll coordinate this complex feature for your project"
-├── Project Analyst: "Detected Django + React stack, assembling specialists"
-├── Backend Expert: "Implementing authentication with Django patterns"
-├── API Architect: "Designing RESTful resources with validation"
-├── Frontend Dev: "Building React components with modern patterns"
-└── Database Expert: "Optimizing queries and relationships"
-
-Result: Production-ready implementation tailored to your stack
-```
-
-## ⚠️ Important Notice
-
-**This project is experimental and token-intensive.** I'm actively testing these agents with Claude Max subscription ($200/month) - expect high token consumption during complex workflows. Use with caution and monitor your usage.
-
-## 🚀 Quick Start (2 Minutes)
-
-### 1. Install the Agents
-```bash
-git clone https://github.com/vijaythecoder/awesome-claude-agents.git
-cp -r awesome-claude-agents/agents ~/.claude/
-```
-
-### 2. Configure for Your Project
-Navigate to your project directory and run:
-
-```bash
-claude "Use team-configurator to set up my AI development team"
-```
-
-### 3. Start Building
-```bash
-claude "Build a complete user authentication system"
-```
-
-Your AI team will automatically use the right specialists for your tech stack!
-
-## 🎯 How Auto-Configuration Works
-
-The team-configurator agent is your AI team setup expert. When invoked, it:
-
-1. **Checks Existing Setup** - Looks for CLAUDE.md and preserves your customizations
-2. **Analyzes Your Stack** - Uses project-analyst to detect frameworks and patterns
-3. **Scans Available Agents** - Discovers all agents in ~/.claude/agents/
-4. **Creates Smart Mappings** - Routes tasks to the perfect specialist
-5. **Updates CLAUDE.md** - Saves configuration without removing existing content
-
-### Three-Phase Orchestration
-
-Your Tech Lead coordinates work through:
-- **Research Phase** - Multiple specialists gather information in parallel
-- **Planning Phase** - Creates tasks with TodoWrite, identifying dependencies
-- **Execution Phase** - Agents work together, sharing context efficiently
-
-Example output for a Django + React project:
-```markdown
-✅ Project Optimization Complete!
-
-Detected Stack:
-- Backend: Django 4.2 (Python)
-- Frontend: React 18 with TypeScript
-- Database: PostgreSQL
-
-Configured Specialists:
-- API: @django-api-developer
-- Backend: @django-backend-expert
-- Frontend: @react-component-architect
-- Database: @django-orm-expert
-
-Your AI development team is ready!
-```
-
-## 👥 Meet Your AI Development Team
-
-### 🎭 Orchestrators (3 agents)
-- **[Tech Lead Orchestrator](agents/orchestrators/tech-lead-orchestrator.md)** - Coordinates complex projects through three-phase workflow
-- **[Project Analyst](agents/orchestrators/project-analyst.md)** - Detects your tech stack and enables smart routing
-- **[Team Configurator](agents/orchestrators/team-configurator.md)** - Sets up your perfect AI development team automatically
-
-### 💼 Framework Specialists (15 agents)
-- **Laravel** - Backend Expert, API Architect, Eloquent Expert
-- **Django** - Backend Expert, API Developer, ORM Expert  
-- **Rails** - Backend Expert, API Developer, ActiveRecord Expert
-- **React** - Component Architect, State Manager, Next.js Expert
-- **Vue** - Component Architect, State Manager, Nuxt Expert
-
-### 🌐 Universal Experts (4 agents)
-- **[Backend Developer](agents/universal/backend-developer.md)** - Polyglot programmer for any backend
-- **[Frontend Developer](agents/universal/frontend-developer.md)** - Modern UI for any framework
-- **[API Architect](agents/universal/api-architect.md)** - RESTful and GraphQL design
-- **[Tailwind CSS Expert](agents/universal/tailwind-css-expert.md)** - Pixel-perfect responsive designs
-
-### 🔧 Core Team (4 agents)
-- **[Code Archaeologist](agents/core/code-archaeologist.md)** - Explores and documents any codebase
-- **[Code Reviewer](agents/core/code-reviewer.md)** - Ensures quality and best practices
-- **[Performance Optimizer](agents/core/performance-optimizer.md)** - Makes everything blazing fast
-- **[Documentation Specialist](agents/core/documentation-specialist.md)** - Creates clear, comprehensive documentation
-
-**Total: 26 specialized agents** working together to build your projects!
-
-[Browse all agents →](agents/)
-
-## 🎬 Real-World Examples
-
-### E-commerce Shopping Cart
-```
-You: "Add a shopping cart to my online store where users can add products, 
-update quantities, and see the total price with tax calculation"
-
-Tech Lead orchestrates:
-→ Research: 
-  • Project Analyst detects Laravel + Vue.js stack
-  • Code Archaeologist examines existing product/user models
-  • API Architect reviews current endpoint patterns
-  
-→ Planning: Creates tasks for cart schema, API endpoints, UI components
-  
-→ Execution:
-  • Laravel Backend Expert creates Cart model and relationships
-  • Laravel API Architect builds RESTful cart endpoints
-  • Vue Component Architect implements reactive cart sidebar
-  • Backend Developer integrates tax calculation API
-
-Result: Working cart with persistent storage, guest checkout support, 
-        and automatic tax calculation based on user location
-```
-
-### User Authentication System
-```
-You: "I need users to sign up with email verification, login with remember me 
-option, and reset forgotten passwords"
-
-Tech Lead orchestrates:
-→ Research:
-  • Project Analyst identifies Django + React setup
-  • Code Reviewer checks security requirements
-  • Django Backend Expert reviews existing User model
-  
-→ Planning: User model extension, JWT tokens, email templates, auth forms
-  
-→ Execution:
-  • Django Backend Expert implements registration with email verification
-  • Django API Developer creates secure auth endpoints
-  • React Component Architect builds responsive login/signup forms
-  • Performance Optimizer adds rate limiting and caching
-
-Result: Complete auth system with JWT tokens, secure password hashing,
-        email verification, and forgot password flow
-```
-
-### Analytics Dashboard
-```
-You: "Show me daily active users, revenue trends for last 30 days, and 
-top-selling products in a dashboard"
-
-Tech Lead orchestrates:
-→ Research:
-  • Project Analyst detects Rails + React with PostgreSQL
-  • Performance Optimizer profiles current query performance
-  • Rails Backend Expert identifies data sources
-  
-→ Planning: Aggregation queries, caching strategy, chart components
-  
-→ Execution:
-  • Rails ActiveRecord Expert writes optimized analytics queries
-  • Performance Optimizer implements Redis caching layer
-  • React Component Architect builds interactive Chart.js visualizations
-  • Rails API Developer creates efficient data endpoints
-
-Result: Real-time dashboard with sub-second load times, export functionality,
-        and mobile-responsive design
-```
-
-## 🔥 Why Teams Beat Solo AI
-
-- **Specialized Expertise**: Each agent masters their domain with deep, current knowledge
-- **Real Collaboration**: Agents coordinate seamlessly, sharing context and handing off tasks
-- **Tailored Solutions**: Get code that matches your exact stack and follows its best practices
-- **Parallel Execution**: Multiple specialists work simultaneously for faster delivery
-
-## 📈 The Impact
-
-- **Ship Faster** - Complete features in minutes, not days
-- **Better Code Quality** - Every line follows best practices
-- **Learn As You Code** - See how experts approach problems
-- **Scale Confidently** - Architecture designed for growth
-
-## 📚 Learn More
-
-- [How Agent Teams Collaborate](docs/agent-team.md) - See the magic behind team coordination
-- [Creating Custom Agents](docs/creating-agents.md) - Build specialists for your needs
-- [Architecture Guide](docs/architecture.md) - Technical deep dive
-- [Best Practices](docs/best-practices.md) - Get the most from your AI team
-
-## 💬 Join The Community
-
-- ⭐ **Star this repo** to show support
-- 🐛 [Report issues](https://github.com/vijaythecoder/awesome-claude-agents/issues)
-- 💡 [Share ideas](https://github.com/vijaythecoder/awesome-claude-agents/discussions)
-- 🎉 [Success stories](https://github.com/vijaythecoder/awesome-claude-agents/discussions/categories/show-and-tell)
-
-## 📄 License
-
-MIT License - Use freely in your projects!
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=vijaythecoder/awesome-claude-agents&type=Date)](https://www.star-history.com/#vijaythecoder/awesome-claude-agents&Date)
----
+> **Curated list of production-grade Claude AI agents** — specialist agents, multi-agent orchestration, parallel swarms, and real development team simulations
 
 <p align="center">
-  <strong>Transform Claude Code into an AI development team that ships production-ready features</strong><br>
-  <em>Simple setup. Powerful results. Just describe and build.</em>
+  <a href="https://github.com/hmzainjamil/awesome-claude-agents/stargazers"><img src="https://img.shields.io/github/stars/hmzainjamil/awesome-claude-agents?style=for-the-badge&labelColor=555&color=yellow" alt="Stars"/></a>
+  <a href="https://github.com/hmzainjamil/awesome-claude-agents/network/members"><img src="https://img.shields.io/github/forks/hmzainjamil/awesome-claude-agents?style=for-the-badge&labelColor=555&color=blue" alt="Forks"/></a>
+  <a href="https://github.com/hmzainjamil/awesome-claude-agents/issues"><img src="https://img.shields.io/github/issues/hmzainjamil/awesome-claude-agents?style=for-the-badge&labelColor=555&color=red" alt="Issues"/></a>
+  <a href="https://github.com/hmzainjamil/awesome-claude-agents/pulls"><img src="https://img.shields.io/github/issues-pr/hmzainjamil/awesome-claude-agents?style=for-the-badge&labelColor=555&color=purple" alt="PRs"/></a>
+  <a href="https://github.com/hmzainjamil/awesome-claude-agents/commits/main"><img src="https://img.shields.io/github/last-commit/hmzainjamil/awesome-claude-agents?style=for-the-badge&labelColor=555&color=green" alt="Last Commit"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/vijaythecoder/awesome-claude-agents">GitHub</a> •
-  <a href="docs/architecture.md">Documentation</a> •
-  <a href="https://github.com/vijaythecoder/awesome-claude-agents/discussions">Community</a>
+  <img src="https://img.shields.io/badge/Claude_Code-compatible-blue?style=flat&labelColor=555"/>
+  <img src="https://img.shields.io/badge/Multi--agent-orchestration-orange?style=flat&labelColor=555"/>
+  <img src="https://img.shields.io/badge/Awesome-list-red?style=flat&labelColor=555&logo=awesome"/>
+  <img src="https://img.shields.io/badge/License-MIT-lightgrey?style=flat&labelColor=555"/>
+</p>
+
+---
+
+## Why This Exists
+
+Claude Code is powerful solo. Claude agents in teams are exponentially more capable. The ecosystem is fragmented — agents scattered across GitHub, Discord, X threads, and private repos. This list aggregates the best production-grade multi-agent systems, specialist agents, and orchestration frameworks in one place.
+
+**Problem:** Generic AI responses miss domain-specific best practices. A backend expert needs different context than a frontend expert. Multi-agent systems solve this by assigning specialized agents to specialized problems — just like real engineering teams.
+
+---
+
+## At a Glance
+
+| Category | Count | Best For |
+|---|---|---|
+| Specialist agents | 40+ | Single-domain deep expertise |
+| Multi-agent orchestrators | 15+ | Parallel workloads, complex features |
+| Development team simulators | 8+ | Full-stack feature delivery |
+| Research agents | 10+ | Literature review, competitive intel |
+| DevOps agents | 12+ | CI/CD, infrastructure, monitoring |
+| Security agents | 7+ | Pen testing, compliance, audits |
+| Marketing agents | 9+ | SEO, ads, content, outreach |
+| Data agents | 8+ | ETL, analysis, visualization |
+| Agent frameworks | 20+ | Build your own agents |
+| MCP-native agents | 30+ | Tool-augmented agents |
+
+---
+
+## 🧠 CONCEPTS
+
+| Concept | Description |
+|---|---|
+| **Specialist agent** | Single-domain expert: one SKILL.md + domain knowledge + workflows |
+| **Orchestrator agent** | Coordinates parallel specialist agents, merges outputs |
+| **Swarm** | N identical agents running same task with different seeds → vote/merge |
+| **Pipeline agent** | Sequential chain: research → draft → review → publish |
+| **Persona** | Named character with specific communication style and decision framework |
+| **MCP agent** | Agent with direct tool access via Model Context Protocol |
+| **Headless agent** | No human approval loop — full autonomous execution |
+| **Budget agent** | Token-aware agent that self-limits based on cost thresholds |
+| **Memory agent** | Persistent memory across sessions via SQLite/vector store |
+| **Eval harness** | Automated agent quality testing and regression suite |
+
+### 🔥 Hot
+
+- **Development team simulation** — Tech Lead + Backend + Frontend + DB + API agents coordinate to deliver complete features with zero human handoffs
+- **Parallel research swarms** — 5 agents query different sources simultaneously, orchestrator synthesizes consensus answer in <30s
+- **Budget-aware routing** — agents automatically downgrade model tier when cost threshold hit mid-task
+- Source → [HMZ](https://github.com/hmzainjamil)
+
+---
+
+## 🚀 Official Resources
+
+- [Claude Code Docs](https://docs.anthropic.com/en/docs/claude-code) — official documentation
+- [Anthropic Skills Store](https://claude.ai/skills) — official skill marketplace
+- [MCP Protocol](https://modelcontextprotocol.io/) — tool integration standard
+- [Claude API](https://www.anthropic.com/api) — direct API access
+
+---
+
+## 🤖 Specialist Agents
+
+### Engineering
+
+| Agent | Stars | Description |
+|---|---|---|
+| [claude-skills](https://github.com/alirezarezvani/claude-skills) | 5200+ | 235 production skills — backend, frontend, DevOps, marketing |
+| [awesome-claude-skills](https://github.com/hmzainjamil/awesome-claude-skills) | — | Curated skill implementations |
+| [everything-claude-code](https://github.com/hmzainjamil/everything-claude-code) | — | Hackathon-winner configs |
+| [claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 20k+ | Task dependency management + AI decomposition |
+| [hermes-agent](https://github.com/NousResearch/hermes-agent) | — | 30+ tools, 80+ skills, persistent memory |
+
+### Research & Analysis
+
+| Agent | Stars | Description |
+|---|---|---|
+| [llm-council-consensus-skill](https://github.com/hmzainjamil/llm-council-consensus-skill) | — | Multi-LLM council with peer review + synthesis |
+| [deep-research](https://github.com/assafelovic/gpt-researcher) | 15k+ | Autonomous deep research with citations |
+| [perplexity-search skill](https://github.com/hmzainjamil/claude-ai-system) | — | Real-time web search integration |
+
+### Marketing & SEO
+
+| Agent | Stars | Description |
+|---|---|---|
+| [geo-seo-claude](https://github.com/hmzainjamil/geo-seo-claude) | — | GEO + SEO audit suite |
+| [claude-seo](https://github.com/AgriciDaniel/claude-seo) | — | 20 sub-skills, full SEO analysis |
+
+---
+
+## 🧩 Multi-Agent Frameworks
+
+| Framework | Language | Description |
+|---|---|---|
+| [MAE](https://github.com/hmzainjamil/claude-ai-system) | Bash/Python | 12-agent swarm with Groq decomposition |
+| [Paperclip AI](https://paperclip.ing) | TypeScript | Full company OS with AI employees |
+| [CrewAI](https://github.com/joaomdmoura/crewAI) | Python | Role-based crews with memory |
+| [AutoGen](https://github.com/microsoft/autogen) | Python | Microsoft multi-agent conversations |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Python | Stateful multi-actor DAGs |
+| [Swarm](https://github.com/openai/swarm) | Python | Lightweight agent handoff protocol |
+| [OpenClaw](https://github.com/hmzainjamil/claude-ai-system) | Python | Parallel agent spawning with merge |
+
+---
+
+## ⚙️ HOW IT WORKS
+
+Multi-agent development team pattern:
+```
+User: "Build user authentication"
+         ↓
+Tech Lead agent — decomposes task into subtasks
+         ↓
+[Parallel execution]
+Backend agent → Django auth + JWT implementation
+API agent → REST endpoint design + validation
+Frontend agent → React login/register components
+DB agent → Schema design + migration
+         ↓
+Tech Lead → merges, resolves conflicts, code review
+         ↓
+Output: complete, production-ready feature
+```
+
+---
+
+## 📟 USAGE
+
+```bash
+# Install claude-ai-system (includes MAE multi-agent)
+git clone https://github.com/hmzainjamil/claude-ai-system ~/.claude-ai-system
+
+# Run multi-agent task
+mae run "Build REST API for user management with JWT auth"
+
+# Run parallel agents
+tcc blast "research auth patterns" "design DB schema" "draft API spec"
+
+# Fire all queued tasks
+tcc fire all
+```
+
+---
+
+## ⚙️ CONFIGURATION
+
+| Setting | Default | Description |
+|---|---|---|
+| `MAE_AGENTS` | `12` | Number of parallel agents in swarm |
+| `MAE_PROVIDER` | `groq` | Default inference provider |
+| `MAE_MODEL` | `llama-3.3-70b` | Default model |
+| `TCC_QUEUE_MAX` | `50` | Max tasks in queue |
+| `TCC_WAVE_SIZE` | `6` | Agents per wave (RAM safety) |
+| `SYNTHESIS_MODEL` | `opus` | Model for final synthesis |
+| `BUDGET_MAX_TOKENS` | `500000` | Per-run token budget |
+| `PARALLEL_MAX` | `8` | Max simultaneous agents |
+| `MEMORY_BACKEND` | `sqlite` | `sqlite` or `vector` |
+| `OUTPUT_DIR` | `~/.claude/tcc-logs/` | Run output directory |
+| `CHECKPOINT_INTERVAL` | `300` | Seconds between state saves |
+
+---
+
+## 💡 TIPS AND TRICKS
+
+### Agent Design
+1. **Narrow scope wins** — agents with single responsibility outperform generalists. `backend-auth-agent` > `backend-agent`. Source → [HMZ](https://github.com/hmzainjamil)
+2. **Include failure modes** — SKILL.md should define what agent does when blocked, not just happy path. Source → [HMZ](https://github.com/hmzainjamil)
+3. **Context injection** — pass repo structure + tech stack at agent init, not per-request. Source → [HMZ](https://github.com/hmzainjamil)
+
+### Orchestration
+4. **Wave-batch for RAM** — don't spawn all agents simultaneously. 6 agents/wave prevents OOM on 16GB RAM. Source → [HMZ](https://github.com/hmzainjamil)
+5. **Synthesis bottleneck** — always use strongest model (Opus) for synthesis step, cheapest for gather steps. Source → [HMZ](https://github.com/hmzainjamil)
+6. **Conflict resolution** — orchestrator should detect file conflicts before merge, not after. Source → [HMZ](https://github.com/hmzainjamil)
+
+### Cost Control
+7. **Token budgets per role** — research agents: 10K tokens. Implementation agents: 50K. Synthesis: 20K. Source → [HMZ](https://github.com/hmzainjamil)
+8. **Cache system prompts** — identical system prompts across agents → cache hit → 90% cost reduction. Source → [HMZ](https://github.com/hmzainjamil)
+9. **Groq for coordination** — use free Groq for task decomposition and routing, Claude only for final output. Source → [HMZ](https://github.com/hmzainjamil)
+
+### Debugging
+10. **Log every agent turn** — `~/.claude/tcc-logs/` contains full transcripts. Search with `grep -r "ERROR"`. Source → [HMZ](https://github.com/hmzainjamil)
+11. **Replay failed runs** — `tcc replay <run-id>` re-executes from last checkpoint. Source → [HMZ](https://github.com/hmzainjamil)
+12. **Agent isolation testing** — test each specialist agent solo before wiring into orchestrator. Source → [HMZ](https://github.com/hmzainjamil)
+
+---
+
+## 🔧 TROUBLESHOOTING
+
+| Issue | Cause | Fix |
+|---|---|---|
+| Agents produce conflicting code | No conflict detection in orchestrator | Add pre-merge conflict check |
+| RAM exhaustion on spawn | Too many parallel agents | Reduce `TCC_WAVE_SIZE` to 4 |
+| Synthesis misses key points | Truncated agent outputs | Increase per-agent token budget |
+| Agents loop indefinitely | Missing termination condition | Add `MAX_STEPS` to SKILL.md |
+| Slow inter-agent communication | Polling-based coordination | Switch to event-based wake |
+| Agent loses context mid-task | Context window exceeded | Use `context-compression` skill |
+| Wrong specialist assigned | Orchestrator misclassified task | Add explicit routing rules to orchestrator |
+| Duplicate work across agents | No work-claiming mechanism | Implement task lock before execution |
+
+---
+
+## 📊 ARCHITECTURE
+
+```
+User Request
+    ↓
+Orchestrator (Tech Lead agent)
+    ├── Task decomposition via LLM
+    ├── Specialist assignment
+    └── Work queue
+         ↓
+[Wave 1: Parallel]        [Wave 2: Parallel]
+Backend Agent             Frontend Agent
+API Agent                 Test Agent
+DB Agent                  Docs Agent
+    ↓                         ↓
+Merge Layer (conflict detection)
+    ↓
+Synthesis Agent (Opus)
+    ↓
+Final Output → Paperclip issue / file system
+```
+
+---
+
+## 🗺️ ROADMAP
+
+- [ ] Agent capability registry — searchable database of all published agents
+- [ ] Standardized agent benchmarks — eval harness for comparing agents
+- [ ] Agent marketplace — publish/install agents like npm packages
+- [ ] Visual orchestrator builder — drag-and-drop agent pipeline UI
+- [ ] Cost calculator — estimate token cost before running multi-agent task
+- [ ] Agent versioning — pin agents to specific versions in workflows
+
+---
+
+## ☠️ STARTUPS / BUSINESSES
+
+Multi-agent systems are the competitive moat for AI-first companies. While competitors run one AI per task, you run 12 specialists in parallel. Feature delivery in hours not days. Code review, documentation, tests — all automated.
+
+**ROI math:** 1 senior engineer = $200K/yr. 12-agent MAE swarm = ~$50/mo in API costs. Same throughput, 4000× cheaper.
+
+**Agency use case:** client requests feature → MAE decomposes → specialists execute → Tech Lead merges → delivered to client. Zero human engineering time on standard features.
+
+---
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=hmzainjamil/awesome-claude-agents&type=Date)](https://star-history.com/#hmzainjamil/awesome-claude-agents&Date)
+
+---
+
+<p align="center">
+  Built by <a href="https://github.com/hmzainjamil">HMZ</a> · <a href="https://github.com/hmzainjamil/awesome-claude-agents/issues">Report Bug</a> · <a href="https://github.com/hmzainjamil/awesome-claude-agents/pulls">Contribute</a>
 </p>
